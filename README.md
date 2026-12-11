@@ -1,2 +1,2 @@
-# hello-world
+# hello
 this repo for practice github flow
